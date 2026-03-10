@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: security-txt-hunter
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_ADMIN_ID
+        sync: false
+      - key: PORT
+        value: 4000
